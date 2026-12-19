@@ -79,3 +79,5 @@ html.intro-playing body>header,html.intro-playing body>main,html.intro-playing b
 
 .project-shot{object-position:center top}
 .project-links{display:flex;gap:18px;margin-top:15px;font:9px var(--mono);color:#b4c8e8}.project-links a{transition:color .2s ease}.project-links a:hover{color:var(--accent)}
+
+@media(min-width:761px){.feature-card{grid-row:auto}.feature-card .project-visual{height:245px}}@media(min-width:1021px){.projects{grid-template-columns:repeat(3,minmax(0,1fr))}}
