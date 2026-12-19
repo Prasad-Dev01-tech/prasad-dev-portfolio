@@ -13,7 +13,7 @@ Open `index.html` in a web browser, or open this folder in VS Code and use its L
 - Replace `hello@example.com` in `index.html` with a contact email you want public.
 - Add your real GitHub and LinkedIn links when ready.
 - Review each project description and add its live demo and GitHub repository links once published.
-- `images/` contains screenshots for Code Quality Gate and API Mock & Test Lab.
+- `images/` contains screenshots for Contact Manager, Code Quality Gate, and API Mock & Test Lab.
 
 ## Update the published site
 
