@@ -15,7 +15,7 @@ Open `index.html` in a web browser, or open this folder in VS Code and use its L
 
 ## Update the published site
 
-After the portfolio is connected to GitHub Pages or Cloudflare Pages, edit these files, save, and push the changes to GitHub. The hosting service can publish the update automatically. The project links and screenshot captions should be updated when their hosted URLs are ready.
+This portfolio is published through GitHub Pages. Edit the files, save, and push the changes to the `main` branch; GitHub Actions will publish the update automatically.
 
 ## Stack
 
