@@ -2,6 +2,8 @@
 
 A responsive portfolio page for Prasad Mouli, built with plain HTML, CSS, and JavaScript. No install step or build tools are required.
 
+Live site: <https://prasad-dev01-tech.github.io/prasad-dev-portfolio/>.
+
 ## Open locally
 
 Open `index.html` in a web browser, or open this folder in VS Code and use its Live Server extension if installed.
