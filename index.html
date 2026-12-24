@@ -1,42 +1,851 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0f18">
-  <meta name="description" content="Prasad Mouli's developer portfolio: useful, thoughtful web projects built with JavaScript and modern tools.">
-  <title>Prasad.Dev — Developer Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#080b09">
+  <meta
+    name="description"
+    content="Prasad Mouli — Computer Science Engineering student specializing in Artificial Intelligence, Machine Learning, software development and backend technologies."
+  >
+  <meta name="author" content="Prasad Mouli">
+
+  <title>Prasad.Dev | Software Developer & AI/ML Enthusiast</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=project-grid-3col-1">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
+
 <body>
-  <header class="topbar"><a class="brand" href="#home" aria-label="Prasad.Dev home">Prasad<span>.Dev</span><i>®</i></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="availability" href="#contact"><span></span> Open to opportunities</a></header>
-  <main id="home">
-    <section class="hero wrap">
-      <div class="hero-copy"><p class="eyebrow"><span class="spark">✳</span> DEVELOPER · BUILDING IN PUBLIC</p><h1>Turning ideas into<br><span>useful things.</span></h1><p class="intro">Hi, I’m Prasad Mouli — an aspiring developer learning by building practical tools for the web.</p><div class="actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="button secondary" href="#contact">Get in touch <span>↗</span></a></div><div class="hero-meta"><span>BASED IN INDIA</span><span class="line"></span><span>AVAILABLE FOR OPPORTUNITIES</span></div></div>
-      <div class="hero-art" aria-label="Prasad.Dev mark surrounded by orbiting coding language names"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="language-orbit language-js"><span>JavaScript</span></div><div class="language-orbit language-py"><span>Python</span></div><div class="language-orbit language-c"><span>C</span></div><div class="language-orbit language-java"><span>Java</span></div><div class="core"><span class="monogram">P</span><span class="core-dot">.</span></div><div class="art-label label-top">DESIGN <b>+</b> CODE</div><div class="art-label label-bottom">MAKE IT USEFUL <span>↗</span></div></div>
-      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
-    </section>
-    <section class="work-section wrap reveal" id="work"><div class="section-head"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Things I’ve <span>built.</span></h2></div><p class="section-note">Small, practical projects that help me learn by solving real problems.</p></div>
-      <div class="projects">
-        <article class="project-card feature-card reveal"><div class="project-visual visual-contact"><img class="project-shot" src="images/contact-management-demo.png" alt="Contact Management System with three sample contacts and search controls" loading="lazy"><span class="visual-tag">LIVE PROJECT ↗</span></div><div class="project-info"><div class="project-title"><div><p class="eyebrow">01 — WEB APP</p><h3>Contact Manager</h3></div><a class="round-link" href="https://contact-manager-portfolio.contact-management-system.workers.dev/" target="_blank" rel="noreferrer" aria-label="Open live Contact Manager">↗</a></div><p>A simple way to organize, search, and manage personal contacts. Built as a hands-on full-stack learning project.</p><div class="tags"><span>JavaScript</span><span>REST API</span><span>Cloudflare</span></div><div class="project-links"><a href="https://contact-manager-portfolio.contact-management-system.workers.dev/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/Prasad-Dev01-tech/contact-management-system" target="_blank" rel="noreferrer">Source on GitHub ↗</a></div></div></article>
-        <article class="project-card reveal"><div class="project-visual visual-quality"><img class="project-shot" src="images/code-quality-gate-demo.png" alt="Code Quality Gate browser demo showing a sample project scan" loading="lazy"></div><div class="project-info"><div class="project-title"><div><p class="eyebrow">02 — DEVELOPER TOOL</p><h3>Code Quality Gate</h3></div><a class="round-link" href="https://prasad-dev01-tech.github.io/code-quality-gate/" target="_blank" rel="noreferrer" aria-label="Open live Code Quality Gate demo">↗</a></div><p>A lightweight local checker for common project setup, secret hygiene, and code maintenance signals.</p><div class="tags"><span>Node.js</span><span>JavaScript</span><span>CLI</span></div><div class="project-links"><a href="https://prasad-dev01-tech.github.io/code-quality-gate/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/Prasad-Dev01-tech/code-quality-gate" target="_blank" rel="noreferrer">Source on GitHub ↗</a></div></div></article>
-        <article class="project-card reveal"><div class="project-visual visual-api"><img class="project-shot" src="images/api-mock-test-lab-demo.png" alt="API Mock and Test Lab hosted demo showing sample endpoints" loading="lazy"></div><div class="project-info"><div class="project-title"><div><p class="eyebrow">03 — DEVELOPER TOOL</p><h3>API Mock &amp; Test Lab</h3></div><a class="round-link" href="https://prasad-api-mock-test-lab.contact-management-system.workers.dev/" target="_blank" rel="noreferrer" aria-label="Open live API Mock and Test Lab demo">↗</a></div><p>Create mock endpoints and test JSON responses while building a frontend before a real backend is ready.</p><div class="tags"><span>Node.js</span><span>HTTP</span><span>JSON</span></div><div class="project-links"><a href="https://prasad-api-mock-test-lab.contact-management-system.workers.dev/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/Prasad-Dev01-tech/api-mock-test-lab" target="_blank" rel="noreferrer">Source on GitHub ↗</a></div></div></article>
+
+  <!-- ================= HEADER ================= -->
+
+  <header class="topbar">
+    <div class="nav-wrap">
+
+      <a href="#home" class="brand" aria-label="Prasad Dev home">
+        Prasad<span>.Dev</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="availability">
+          <span class="availability-dot"></span>
+          Open to opportunities
+        </span>
+
+        <a href="#contact" class="nav-cta">Hire Me <span>↗</span></a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-controls="main-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
       </div>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ================= 01. HOME / HERO ================= -->
+
+    <section class="hero wrap" id="home">
+
+      <div class="hero-copy reveal">
+
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          HELLO, WORLD! I'M
+        </p>
+
+        <h1>
+          Prasad <span>Mouli.</span>
+        </h1>
+
+        <h2 class="hero-headline">
+          Building Intelligent Software &amp; Digital Experiences.
+        </h2>
+
+        <p class="hero-description">
+          Computer Science Engineer specializing in software development,
+          backend technologies and Artificial Intelligence.
+          I enjoy transforming ideas into practical digital solutions
+          through continuous learning and building.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#work" class="primary-button">
+            Explore My Work <span>↗</span>
+          </a>
+
+          <a href="#contact" class="secondary-button">
+            Let's Talk
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a
+            href="https://github.com/Prasad-Dev01-tech"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub ↗</a>
+
+          <a
+            href="https://www.linkedin.com/in/prasad-dev-203434414/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >LinkedIn ↗</a>
+
+          <a href="mailto:officialprasaddev@gmail.com">
+            Email ↗
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-art reveal" aria-label="Developer themed illustration">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="core">
+          <span class="core-symbol">P<span>.</span></span>
+          <span class="core-caption">PRASAD.DEV</span>
+        </div>
+
+        <span class="orbit-label orbit-label-one">PYTHON</span>
+        <span class="orbit-label orbit-label-two">JAVA</span>
+        <span class="orbit-label orbit-label-three">JAVASCRIPT</span>
+        <span class="orbit-label orbit-label-four">AI / ML</span>
+
+      </div>
+
     </section>
-    <section class="about-section" id="about"><div class="wrap about-grid reveal"><div><p class="eyebrow">02 / A LITTLE ABOUT ME</p><h2>Curious by nature.<br><span>Builder by practice.</span></h2></div><div class="about-copy"><p>I’m a Computer Science student focused on software development, learning by building practical apps and websites.</p><p>I enjoy exploring new ideas and using AI tools as part of my building process. I’m adaptable, quick to learn, and motivated to keep finding better ways to grow.</p><div class="stack"><span>JAVASCRIPT</span><span>HTML &amp; CSS</span><span>NODE.JS</span><span>GIT</span><span>CLOUDFLARE</span></div><div class="spoken"><span class="eyebrow">SPOKEN LANGUAGES</span><span>Telugu</span><span>English</span><span>Hindi</span></div></div></div></section>
-    <section class="education-section"><div class="wrap education-grid reveal"><div><p class="eyebrow">03 / EDUCATION</p><h2>Learning is<br><span>in progress.</span></h2><p class="education-note">Building a strong foundation in computer science and AI.</p></div><div class="education-list"><article class="education-item"><span class="edu-year">EXPECTED 2027</span><div><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Artificial Intelligence &amp; Machine Learning</p><span>V.S.M. College of Engineering</span><small>Ramachandrapuram, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh</small></div></article><article class="education-item"><span class="edu-year">INTERMEDIATE</span><div><h3>Intermediate</h3><span>GRC Modern Junior College</span><small>Ramachandrapuram, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh</small></div></article><article class="education-item"><span class="edu-year">10TH STANDARD</span><div><h3>Secondary School</h3><span>Satyam E.M. High School</span><small>Draksharamam, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh</small></div></article></div></div></section>
-    <section class="contact-section wrap reveal" id="contact"><div class="contact-card"><div><p class="eyebrow">03 / WHAT’S NEXT?</p><h2>Have a good one<br><span>in mind?</span></h2><p>I’m open to entry-level opportunities, collaboration, and conversations about building for the web.</p><a class="button primary" href="mailto:hello@example.com">Say hello <span>↗</span></a></div><div class="contact-decoration"><div class="contact-ring ring-a"></div><div class="contact-ring ring-b"></div><span>LET’S<br>BUILD<span class="green-dot">.</span></span></div></div></section>
+
+
+    <!-- ================= 02. ABOUT ME ================= -->
+
+    <section class="about-section section wrap" id="about">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / INTRODUCTION</p>
+        <h2>About <span>Me.</span></h2>
+        <p class="section-subtitle">
+          A little about who I am and what drives me.
+        </p>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-main reveal">
+
+          <h3>
+            Turning curiosity into
+            <span>real-world solutions.</span>
+          </h3>
+
+          <p>
+            I'm Prasad Mouli, a Computer Science and Engineering student
+            specializing in Artificial Intelligence and Machine Learning
+            at V.S.M. College of Engineering.
+          </p>
+
+          <p>
+            I'm passionate about software development, backend technologies
+            and exploring Artificial Intelligence. I enjoy learning
+            technologies by applying them to practical projects.
+          </p>
+
+          <p>
+            My goal is to continuously improve my technical skills,
+            develop useful applications and grow into a capable
+            software developer.
+          </p>
+
+        </div>
+
+        <div class="about-details reveal">
+
+          <div class="detail-card">
+            <span class="detail-number">01</span>
+            <h4>Problem Solving</h4>
+            <p>Understanding problems and developing practical solutions.</p>
+          </div>
+
+          <div class="detail-card">
+            <span class="detail-number">02</span>
+            <h4>Continuous Learning</h4>
+            <p>Exploring technologies and improving through hands-on work.</p>
+          </div>
+
+          <div class="detail-card">
+            <span class="detail-number">03</span>
+            <h4>Building Projects</h4>
+            <p>Turning concepts into useful software applications.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= 03. SKILLS ================= -->
+
+    <section class="skills-section section wrap" id="skills">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / TECHNICAL EXPERTISE</p>
+        <h2>My <span>Skills.</span></h2>
+        <p class="section-subtitle">
+          Technologies and tools I'm familiar with and continuously developing.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌘</div>
+          <h3>Programming Languages</h3>
+          <div class="tags">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C</span>
+            <span>C#</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">◇</div>
+          <h3>Frontend Development</h3>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌘</div>
+          <h3>Backend Development</h3>
+          <div class="tags">
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>REST APIs</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">▤</div>
+          <h3>Databases</h3>
+          <div class="tags">
+            <span>MongoDB</span>
+            <span>SQL</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌬</div>
+          <h3>AI &amp; Machine Learning</h3>
+          <div class="tags">
+            <span>Artificial Intelligence</span>
+            <span>Machine Learning</span>
+            <span>Prompt Engineering</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">⚙</div>
+          <h3>Tools &amp; Platforms</h3>
+          <div class="tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Postman</span>
+            <span>VS Code</span>
+            <span>Docker</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="skills-note reveal">
+        Skill levels are continuously evolving through learning and practical development.
+      </p>
+
+    </section>
+
+
+   
+<!-- ================= 04. EXPERIENCE ================= -->
+
+<section class="experience-section section wrap" id="experience">
+
+  <div class="section-heading reveal">
+    <p class="eyebrow">03 / PROFESSIONAL JOURNEY</p>
+    <h2>My <span>Experience.</span></h2>
+    <p class="section-subtitle">
+      Internship experience and practical technology exposure.
+    </p>
+  </div>
+
+  <div class="experience-list">
+
+    <!-- Internship 1 -->
+
+    <article class="experience-card reveal">
+
+      <div class="experience-top">
+        <div>
+          <p class="experience-type">INTERNSHIP</p>
+          <h3>Advanced Backend Technologies</h3>
+          <h4>OceanApps Technologies Pvt. Ltd.</h4>
+        </div>
+
+        <span class="experience-date">May – July 2026</span>
+      </div>
+
+      <p>
+        Completed an internship focused on Advanced Backend Technologies,
+        with practical exposure to MongoDB.
+      </p>
+
+      <div class="tags">
+        <span>Backend Technologies</span>
+        <span>MongoDB</span>
+      </div>
+
+    </article>
+
+    <!-- Internship 2 -->
+
+    <article class="experience-card reveal">
+
+      <div class="experience-top">
+        <div>
+          <p class="experience-type">INTERNSHIP</p>
+          <h3>Web Technologies</h3>
+          <h4>OceanApps Technologies Pvt. Ltd.</h4>
+        </div>
+
+        <span class="experience-date">May – July 2025</span>
+      </div>
+
+      <p>
+        Completed an internship in Web Technologies.
+      </p>
+
+      <div class="tags">
+        <span>Web Technologies</span>
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+    
+<!-- ================= 05. FEATURED PROJECTS ================= -->
+
+<section class="work-section section wrap" id="work">
+
+  <div class="section-heading reveal">
+    <p class="eyebrow">04 / SELECTED WORK</p>
+    <h2>Featured <span>Projects.</span></h2>
+    <p class="section-subtitle">
+      A selection of applications and tools I've built.
+    </p>
+  </div>
+
+  <div class="projects">
+
+    <!-- PROJECT 1 -->
+
+    <article class="project-card reveal">
+
+      <div class="project-visual">
+
+        <div class="browser-toolbar">
+          <div class="browser-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="browser-address">
+            <span class="browser-lock">⌑</span>
+            contact-manager.app
+          </div>
+
+          <div class="browser-menu">•••</div>
+        </div>
+
+        <img
+          class="project-shot"
+          src="images/contact-management-demo.png"
+          alt="Contact Management System project preview"
+          loading="lazy"
+        >
+
+      </div>
+
+      <div class="project-info">
+
+        <div class="project-meta">
+          <span>01 / WEB APPLICATION</span>
+          <span>2026</span>
+        </div>
+
+        <h3 class="project-title">Contact Management System</h3>
+
+        <p>
+          A contact management application designed to organize
+          and manage contact information through a web interface.
+        </p>
+
+        <div class="tags">
+          <span>JavaScript</span>
+          <span>REST API</span>
+          <span>Cloudflare</span>
+        </div>
+
+        <div class="project-links">
+          <a
+            href="https://contact-manager-portfolio.contact-management-system.workers.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="round-link"
+          >
+            Live Demo ↗
+          </a>
+
+          <a
+            href="https://github.com/Prasad-Dev01-tech/contact-management-system"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="round-link"
+          >
+            GitHub ↗
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+
+    <!-- PROJECT 2 -->
+
+    <article class="project-card reveal">
+
+      <div class="project-visual">
+
+        <div class="browser-toolbar">
+          <div class="browser-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="browser-address">
+            <span class="browser-lock">⌑</span>
+            code-quality-gate.app
+          </div>
+
+          <div class="browser-menu">•••</div>
+        </div>
+
+        <img
+          class="project-shot"
+          src="images/code-quality-gate-demo.png"
+          alt="Code Quality Gate project preview"
+          loading="lazy"
+        >
+
+      </div>
+
+      <div class="project-info">
+
+        <div class="project-meta">
+          <span>02 / DEVELOPER TOOL</span>
+          <span>2026</span>
+        </div>
+
+        <h3 class="project-title">Code Quality Gate</h3>
+
+        <p>
+          A developer tool focused on checking code quality
+          and supporting more consistent development workflows.
+        </p>
+
+        <div class="tags">
+          <span>Node.js</span>
+          <span>JavaScript</span>
+          <span>CLI</span>
+        </div>
+
+        <div class="project-links">
+          <a
+            href="https://prasad-dev01-tech.github.io/code-quality-gate/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="round-link"
+          >
+            Live Demo ↗
+          </a>
+
+          <a
+            href="https://github.com/Prasad-Dev01-tech/code-quality-gate"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="round-link"
+          >
+            GitHub ↗
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+
+    <!-- PROJECT 3 -->
+
+    <article class="project-card reveal">
+
+      <div class="project-visual">
+
+        <div class="browser-toolbar">
+          <div class="browser-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="browser-address">
+            <span class="browser-lock">⌑</span>
+            api-mock-lab.app
+          </div>
+
+          <div class="browser-menu">•••</div>
+        </div>
+
+        <img
+          class="project-shot"
+          src="images/api-mock-test-lab-demo.png"
+          alt="API Mock and Test Lab project preview"
+          loading="lazy"
+        >
+
+      </div>
+
+      <div class="project-info">
+
+        <div class="project-meta">
+          <span>03 / API DEVELOPMENT TOOL</span>
+          <span>2026</span>
+        </div>
+
+        <h3 class="project-title">API Mock &amp; Test Lab</h3>
+
+        <p>
+          A tool for experimenting with API requests,
+          mock responses and HTTP testing workflows.
+        </p>
+
+        <div class="tags">
+          <span>Node.js</span>
+          <span>HTTP</span>
+          <span>JSON</span>
+        </div>
+
+        <div class="project-links">
+          <a
+            href="https://prasad-api-mock-test-lab.contact-management-system.workers.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="round-link"
+          >
+            Live Demo ↗
+          </a>
+
+          <a
+            href="https://github.com/Prasad-Dev01-tech/api-mock-test-lab"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="round-link"
+          >
+            GitHub ↗
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- ================= 06. EDUCATION ================= -->
+
+<section class="education-section section wrap" id="education">
+
+  <div class="section-heading reveal">
+    <p class="eyebrow">05 / ACADEMIC BACKGROUND</p>
+    <h2>My <span>Education.</span></h2>
+    <p class="section-subtitle">
+      My academic background and technical specialization.
+    </p>
+  </div>
+
+  <div class="education-list">
+
+    <article class="education-card reveal">
+
+      <div class="education-marker"></div>
+
+      <div class="education-content">
+
+        <span class="education-level">BACHELOR'S DEGREE</span>
+
+        <span class="education-year">2023 — 2027</span>
+
+        <h3>B.Tech — Computer Science &amp; Engineering</h3>
+
+        <h4>Artificial Intelligence &amp; Machine Learning</h4>
+
+        <p class="education-institution">
+          V.S.M. College of Engineering
+        </p>
+
+        <p class="education-location">
+          Ramachandrapuram, Andhra Pradesh
+        </p>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+
+    <!-- ================= 07. CONTACT ================= -->
+
+    <section class="contact-section section wrap" id="contact">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 / GET IN TOUCH</p>
+        <h2>Let's Build Something <span>Together.</span></h2>
+
+        <p class="section-subtitle">
+          Have an opportunity, project idea or just want to connect?
+          I'd be happy to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+
+          <h3>Let's start a conversation.</h3>
+
+          <p>
+            I'm open to connecting with developers, recruiters
+            and people interested in building meaningful technology.
+          </p>
+
+          <div class="contact-detail">
+            <span class="contact-label">EMAIL</span>
+            <a href="mailto:officialprasaddev@gmail.com">
+              officialprasaddev@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-label">GITHUB</span>
+            <a
+              href="https://github.com/Prasad-Dev01-tech"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              github.com/Prasad-Dev01-tech ↗
+            </a>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-label">LINKEDIN</span>
+            <a
+              href="https://www.linkedin.com/in/prasad-dev-203434414/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Connect on LinkedIn ↗
+            </a>
+          </div>
+
+        </div>
+
+
+        <form
+          class="contact-form reveal"
+          id="contact-form"
+          action="https://formspree.io/f/myejbapo"
+          method="POST"
+        >
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="What would you like to discuss?"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="primary-button form-submit">
+            Send Message <span>↗</span>
+          </button>
+
+          <p
+            class="form-status"
+            id="form-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
   </main>
-  <footer class="footer wrap"><a class="brand" href="#home">Prasad<span>.Dev</span><i>®</i></a><span>© 2026 PRASAD MOULI · ALL RIGHTS RESERVED</span><a href="https://github.com/Prasad-Dev01-tech" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="#home">BACK TO TOP ↑</a></footer>
+
+
+  <!-- ================= 08. FOOTER ================= -->
+
+  <footer class="footer">
+
+    <div class="footer-inner wrap">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          Prasad<span>.Dev</span>
+        </a>
+
+        <p>
+          Building intelligent software and digital experiences.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a
+          href="https://github.com/Prasad-Dev01-tech"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub ↗</a>
+
+        <a
+          href="https://www.linkedin.com/in/prasad-dev-203434414/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >LinkedIn ↗</a>
+
+        <a href="mailto:officialprasaddev@gmail.com">
+          Email ↗
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom wrap">
+      <p>
+        © <span id="current-year">2026</span> Prasad Mouli. All rights reserved.
+      </p>
+
+      <a href="#home" class="back-to-top">
+        Back to top ↑
+      </a>
+    </div>
+
+  </footer>
+
 </body>
 </html>
-
-
-
-
-
-
